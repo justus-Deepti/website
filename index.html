@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Just Us ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 1. Welcome -->
+  <div class="container active" id="welcome">
+    <h1>Husband Ji 😘❤️</h1>
+    <p>
+      Ye chhoti si website maine aapke liye banayi hai 😊  
+      Dheere dheere aage badho aage badhne ke piche nhi aa skte ....💕
+    </p>
+    <button onclick="startQuestions()">Start 💖</button>
+  </div>
+
+  <!-- 2. Questions -->
+  <div class="container" id="questions">
+    <h2 id="questionText"></h2>
+    <div class="options">
+      <button onclick="nextQuestion()">Option 1</button>
+      <button onclick="nextQuestion()">Option 2</button>
+      <button onclick="nextQuestion()">Option 3</button>
+    </div>
+  </div>
+
+  <!-- 3. Surprise -->
+  <div class="container" id="surprise">
+    <h2>Ek Chhota Surprise 🎁</h2>
+
+    <button onclick="showSurprise()">Click Click... 😄</button>
+
+    <p id="surpriseMsg" style="display:none; margin-top:15px;">
+      Aapka Surprise to mai hu 😁🤣...Majak Majak aakir me mil hi jayega 
+    </p>
+
+    <button id="surpriseNext" style="display:none;" onclick="showLoveNotes()">
+      Next 💕
+    </button>
+  </div>
+
+  <!-- 4. Love Notes -->
+  <div class="container" id="loveNotes">
+    <h2>Kyun aap special ho 💖</h2>
+    <p>• Kyuki aap mere ho na 😁</p>
+    <button onclick="showMemories()">Next 🌸</button>
+  </div>
+
+  <!-- 5. Memories -->
+  <div class="container" id="memories">
+    <h2>Hamari Yaadein 🌙</h2>
+    <p>• Aapke saath bitaya har pal 💕</p>
+    <button onclick="showMiniGame()">Next 🎮</button>
+  </div>
+
+  <!-- 6. Mini Game -->
+  <div class="container" id="miniGame">
+    <h2>Choose One 😄</h2>
+    <button onclick="endGame()">Coffee ☕ ya Chai 🍵</button>
+    <button onclick="endGame()">Movie 🎬 ya Ghumna 😗</button>
+    <button onclick="endGame()">Hug 🤗 ya Kiss 😘</button>
+
+    <p id="kadduMsg" style="display:none; margin-top:15px;">
+      Choice to acchi h, mere Kaddu 😄💖
+    </p>
+  </div>
+
+  <!-- 7. Final -->
+  <div class="container" id="final">
+    <h1>Bas Ek Last Baat 😌</h1>
+    <p class="booper">
+      SABSE IMPORTANT JO SURPRISE THA 😮💥  
+      <br><br>
+      <strong> kya lga aapko mere alawa koi aacha surprise ho skta h kya..... Mai hi to hu 😁😅
+        I LOVE YOU Husband ji❤️😘🥹</strong>
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
